@@ -1,7 +1,7 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Signup from "@/components/Signup";
-import { access, readdir } from "fs/promises";
+import { readdir } from "fs/promises";
 import matter from "gray-matter";
 import { marked } from "marked";
 import Link from "next/link";
@@ -25,12 +25,12 @@ export default async function Email({
     day: "numeric",
   });
 
-  const hasAudio = await access(
-    path.join(process.cwd(), "public", `${slug}.m4a`),
-  ).then(
-    () => true,
-    () => false,
-  );
+  // const hasAudio = await access(
+  //   path.join(process.cwd(), "public", `${slug}.m4a`),
+  // ).then(
+  //   () => true,
+  //   () => false,
+  // );
 
   return (
     <div className={styles.archive}>
@@ -38,7 +38,7 @@ export default async function Email({
       <main className={styles.email}>
         <time dateTime={new Date(date).toISOString()}>{formattedDate}</time>
         <h1>{subject}</h1>
-        {hasAudio && <audio controls src={`/${slug}.m4a`} />}
+        {/* {hasAudio && <audio controls src={`/${slug}.m4a`} />} */}
         <div
           dangerouslySetInnerHTML={{ __html: html }}
           className={styles.content}
