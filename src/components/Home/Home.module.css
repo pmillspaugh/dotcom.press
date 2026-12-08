@@ -18,7 +18,8 @@
 .h1 > span:first-child {
   font-family: var(--crimson-pro);
   font-size: 4rem;
-  line-height: 1.4;
+  line-height: 1;
+  padding-bottom: 1rem;
 }
 
 .h1 > span:last-child {
@@ -30,10 +31,12 @@
 .separator {
   text-align: center;
   font-size: 0.875rem;
+  margin-bottom: -8px;
 }
 
 .main > p:not(:first-child) {
-  /* font-family: var(--crimson-pro); */
+  font-family: var(--crimson-pro);
+  font-size: 1.25rem;
 }
 
 .code {
