@@ -63,6 +63,12 @@
   margin-top: 0em;
 }
 
+@supports (-moz-appearance: none) {
+  .email .content > p:first-child::first-letter {
+    margin-top: 0.12em;
+  }
+}
+
 .email h2 {
   font-size: 2rem;
   line-height: 1.2;
